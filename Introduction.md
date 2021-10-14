@@ -1,4 +1,4 @@
-## WaveTheVoice
+## What is WaveTheVoice?
 Welcome to WaveTheVoice, the tool that generates NFT waves images from your audio records. It respects the uniqueness of each voice and word and allows you to customize it even more with colors and gradients.
 
 ## All links:
