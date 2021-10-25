@@ -8,6 +8,8 @@ Welcome to WaveTheVoice, the tool that generates NFT waves images from your audi
 * [Presentation Slides](https://1drv.ms/p/s!AkFbOIooEd4eb2wjo7gLV-SuTH0)
 * [Minting app (Testnet only)](https://app.wavethevoice.art/)
 * [Twitter](https://twitter.com/WaveTheVoiceNFT)
+* [Discord](https://wavethevoice.art/discord)
+* [Telegram](https://t.me/WaveTheVoiceNFT)
 
 
 
